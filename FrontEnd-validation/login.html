@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Registration</title>
+    <style>
+        body {
+            text-align: center;
+            
+        }
+
+        .Login-button {
+            color: white;
+            background-color: Black;
+        }
+
+#name{
+		
+		color:red;
+}
+
+#pass{
+		color:green;
+}
+
+#mobile{
+		color:blue;
+}
+    </style>
+</head>
+<body>
+<form>
+
+       Mobile<br>
+    <input type = "text" id="mobile" name = "mobile" placeholder = "Enter your mobile"<br><br>
+
+    Password <br>
+    <input type="password" id="pass" name="pass"><br><br>
+
+    <button onclick="validate()" class="Login-button" >Login</button>
+</form>
+     <script>
+	 function validate(){
+			let name = document.getElementById("name").value
+			if(name == "")
+			alert("Please Enter name . . . ")
+			let mobile = document.getElementById("mobile").value
+			if(mobile.length  != 10)
+			alert("Please Enter Valid number ... ")
+			let pass = document.getElementById("pass").value
+			alert("Name :" + name + "\nMobile : " + mobile + "\nPassword: " + pass)
+		
+}
+</script>
+
+</body>
+</html>

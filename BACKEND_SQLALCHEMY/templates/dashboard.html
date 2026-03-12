@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            width: 500px;
+            margin: 120px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h1{
+            color: #333;
+        }
+
+        .username{
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .logout-btn{
+            margin-top: 25px;
+            padding: 10px 20px;
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .logout-btn:hover{
+            background-color: #c82333;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Welcome</h1>
+
+    <h2 class="username">
+        {{ username }}
+    </h2>
+
+    <p>You have successfully logged in.</p>
+
+    <!-- Logout Button -->
+    <form action="{{ url_for('logout') }}" method="GET">
+        <button type="submit" class="logout-btn">
+            Logout
+        </button>
+    </form>
+</div>
+
+</body>
+</html>
